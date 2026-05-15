@@ -1,0 +1,29 @@
+/* Ex03 — grid-template-areas */
+
+body { margin: 0; }
+
+.pagina {
+    display: grid;
+    /* grid-template-areas:
+        "header header header"
+        "nav    main   sidebar"
+        "footer footer footer";
+    */
+    /* grid-template-columns: 200px 1fr 200px; */
+    /* grid-template-rows: auto 1fr auto; */
+    min-height: 100vh;
+}
+
+/* TODO: Atribua grid-area a cada filho */
+/* .cabecalho  { grid-area: header; } */
+/* .navegacao  { grid-area: nav; } */
+/* .conteudo   { grid-area: main; } */
+/* .lateral    { grid-area: sidebar; } */
+/* .rodape     { grid-area: footer; } */
+
+/* Estilos visuais */
+.cabecalho  { background-color: #1e3a5f; color: white; padding: 1rem 2rem; }
+.navegacao  { background-color: #f1f5f9; padding: 1rem; }
+.conteudo   { padding: 2rem; }
+.lateral    { background-color: #f8fafc; padding: 1rem; }
+.rodape     { background-color: #1f2937; color: white; padding: 1rem 2rem; }

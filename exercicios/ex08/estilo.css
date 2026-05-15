@@ -1,0 +1,52 @@
+/* Ex08 — Grid para layout + Flexbox para componentes */
+
+/* GRID: layout macro da página */
+.app {
+    display: grid;
+    /* grid-template-rows: auto 1fr auto; */
+    min-height: 100vh;
+}
+
+/* FLEXBOX: header (componente interno) */
+.app-header {
+    display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    /* gap: 1rem; */
+    padding: 1rem 2rem;
+    background: #1e3a5f;
+    color: white;
+}
+
+.app-nav {
+    display: flex;
+    /* gap: 1.5rem; */
+}
+
+.app-nav a { color: white; text-decoration: none; }
+
+/* GRID: cards dentro do main */
+.cards-grid {
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
+    /* gap: 1.5rem; */
+    padding: 2rem;
+}
+
+.card {
+    padding: 2rem;
+    background: #e0f2fe;
+    border-radius: 8px;
+    /* flex-wrap: wrap; */
+}
+
+/* FLEXBOX: footer */
+.app-footer {
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    padding: 1rem;
+    background: #1f2937;
+    color: white;
+    text-align: center;
+}

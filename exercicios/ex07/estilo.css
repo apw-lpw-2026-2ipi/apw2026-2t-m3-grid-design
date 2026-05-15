@@ -1,0 +1,47 @@
+/* Ex07 — Design System completo no :root
+   TODO: Defina TODAS as variáveis aqui — nunca valores hardcode fora daqui
+*/
+
+:root {
+    /* Cores */
+    /* --cor-primaria: #1e40af; */
+    /* --cor-primaria-hover: #1d3480; */
+    /* --cor-secundaria: #16a34a; */
+    /* --cor-texto: #1f2937; */
+    /* --cor-fundo: #f8fafc; */
+    /* --cor-borda: #e2e8f0; */
+
+    /* Tipografia */
+    /* --fonte-principal: 'Inter', sans-serif; */
+    /* --tamanho-base: 1rem; */
+    /* --tamanho-h1: clamp(1.75rem, 4vw, 3rem); */
+
+    /* Espaçamento */
+    /* --espaco-1: 0.25rem; */
+    /* --espaco-2: 0.5rem; */
+    /* --espaco-4: 1rem; */
+    /* --espaco-8: 2rem; */
+
+    /* Bordas */
+    /* --raio-sm: 4px; */
+    /* --raio-md: 8px; */
+    /* --raio-lg: 16px; */
+}
+
+/* TODO: Use SOMENTE var() para aplicar estilos */
+.grade-cards {
+    display: grid;
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* gap: var(--espaco-4); */
+}
+
+.card {
+    /* border-radius: var(--raio-md); */
+    /* padding: var(--espaco-4); */
+    /* background-color: var(--cor-fundo); */
+    padding: 2rem;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+/* font-family: var(--fonte-principal); */

@@ -1,0 +1,29 @@
+/* Ex04 — grid-column e grid-row com span */
+
+.mosaico {
+    display: grid;
+    /* grid-template-columns: repeat(3, 1fr); */
+    /* gap: 1rem; */
+    padding: 1rem;
+}
+
+/* TODO: Faça o destaque ocupar 2 linhas e 2 colunas */
+/* .bloco-destaque {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+} */
+
+/* TODO: Faça o banner ocupar toda a largura */
+/* .bloco-largo {
+    grid-column: 1 / -1;
+} */
+
+.bloco {
+    padding: 2rem;
+    background-color: #dbeafe;
+    border-radius: 8px;
+    min-height: 100px;
+}
+
+.bloco-destaque { background-color: #1e40af; color: white; }
+.bloco-largo    { background-color: #e0f2fe; }

@@ -1,0 +1,33 @@
+/* Ex09 — Media queries adaptando o Grid
+   Mobile-first: 1 coluna → tablet: 2 → desktop: 3
+*/
+
+/* Mobile (padrão) */
+.grade-responsiva {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 coluna no mobile */
+    gap: 1rem;
+    padding: 1rem;
+}
+
+article {
+    padding: 2rem;
+    background: #dbeafe;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* TODO: Tablet — 2 colunas */
+/* @media (min-width: 640px) {
+    .grade-responsiva {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} */
+
+/* TODO: Desktop — 3 colunas */
+/* @media (min-width: 1024px) {
+    .grade-responsiva {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+} */

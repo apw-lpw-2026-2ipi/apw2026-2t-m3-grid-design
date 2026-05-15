@@ -1,0 +1,20 @@
+/* Ex02 — auto-fit + minmax: responsivo sem @media! */
+
+.galeria-auto {
+    /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
+    /* Isso significa: coloque quantas colunas couberem,
+       cada uma com mínimo 200px e máximo 1fr (igual) */
+
+    /* display: grid; */
+    /* gap: 1.5rem; */
+    padding: 2rem;
+}
+
+.item {
+    /* padding: 2rem; */
+    /* border-radius: 8px; */
+    /* box-shadow: 0 2px 8px rgba(0,0,0,0.1); */
+    background-color: #e0f2fe;
+    text-align: center;
+    padding: 2rem;
+}

@@ -1,0 +1,21 @@
+/* Ex01 — grid-template-columns com fr
+   fr = fração disponível do espaço
+*/
+
+.grade-cursos {
+    /* TODO: Crie uma grade de 3 colunas iguais com fr */
+    /* display: grid; */
+    /* grid-template-columns: 1fr 1fr 1fr; */
+    /* ou: grid-template-columns: repeat(3, 1fr); */
+    /* gap: 1.5rem; */
+    padding: 1rem;
+}
+
+.curso {
+    /* Estilize os cards dos cursos */
+    padding: 2rem;
+    background-color: #1e40af;
+    color: white;
+    border-radius: 8px;
+    /* var() para cores */
+}

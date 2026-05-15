@@ -1,0 +1,16 @@
+{
+  "name": "APW 2026 — M3: CSS Grid",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": { "version": "3.11" },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "pip install beautifulsoup4 cssutils --break-system-packages",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ritwickdey.LiveServer","esbenp.prettier-vscode","formulahendry.auto-rename-tag","usernamehw.errorlens","GitHub.copilot"],
+      "settings": {"editor.tabSize": 2,"editor.formatOnSave": true}
+    }
+  },
+  "forwardPorts": [5500]
+}
